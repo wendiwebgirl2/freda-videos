@@ -18,7 +18,7 @@
       "tool": "image-to-video",
       "start_frame": "characters/freda/refs/locked/seated-couch-mannequin.png",
       "action": "seated perfectly still on the white tufted leather couch, one arm resting on the armrest; the paper floor lamps glow and nothing in the room moves",
-      "notes": "Make the start frame first: run mannequin_frame_prompt from character.json on seated-couch.png, so the mannequin and the woman share one pose and framing."
+      "notes": "Start frame locked: seated-couch-mannequin.png (1950s satin dress). Same pose and room as seated-couch.png."
     },
     {
       "id": "02",
@@ -29,7 +29,7 @@
       "tool": "image-to-video",
       "start_frame": "characters/freda/refs/locked/seated-couch-mannequin.png",
       "end_frame": "characters/freda/refs/locked/seated-couch.png",
-      "action": "the mannequin slowly becomes a living woman: the glossy plastic warms into natural skin starting at the face, the synthetic hair turns into soft real auburn curls, she blinks and takes a breath, and her vintage suit becomes a modern burgundy suit. Subtle and elegant, no flashes, sparkles or particles",
+      "action": "the mannequin slowly becomes a living woman: the glossy plastic warms into natural skin starting at the face, the glass eyes become real green-grey eyes and blink, the smooth wig loosens into full real auburn curls, she takes a breath, and her 1950s satin dress and pearl choker become a modern burgundy blazer, top and trousers with a fine gold chain. Same pose, same couch, same light. Subtle and elegant, no flashes, sparkles or particles",
       "notes": "Expect several takes. Keep the pose identical between start and end frames."
     },
     {
