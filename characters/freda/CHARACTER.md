@@ -21,9 +21,11 @@ Master reference: `refs/freda-2027-turnaround.png` (front, side, back). Mannequi
 
 Do this once, before any film:
 
-1. Generate 4 to 6 realistic portraits from the turnaround sheet using the prompt in `character.json`.
+1. Generate 4 to 6 portraits with `lock_prompt` and `lock_negative` from `character.json`. Attach the turnaround sheet as a
+   **character or face reference only, at low strength**, never as a style reference: an illustrated reference pulls the
+   output toward illustration. `refs/freda-2027-sheet-illustrated.png` is for wardrobe and poses only.
 2. Pick one face. Save it as `refs/locked/front-closeup.png`.
-3. From that face, make the matching set: `three-quarter.png`, `full-standing.png`, `seated-couch.png`.
+3. From that face, make the matching set with the `lock_set` prompts: `three-quarter.png`, `full-standing.png`, `seated-couch.png`.
 4. Every later shot of the realistic Freda attaches these files. Replace them only on purpose.
 
 ## Voice
