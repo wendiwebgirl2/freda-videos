@@ -1,0 +1,13 @@
+{
+  "slug": "lobby-studio",
+  "name": "Lobby Studio",
+  "kind": "live-action, photoreal, AI-generated",
+  "aspect": ["16:9", "9:16"],
+  "fps": 24,
+  "refs": ["styles/lobby-studio/refs/lobby-wide.jpg"],
+  "prompt_suffix": "Photoreal, cinematic, warm 3200K three-point studio lighting with a soft key from camera-left and a warm rim light on the hair, shallow depth of field, 24fps, subtle film grain, warm grade of wood ambers, cream whites and burgundy, mid-century modern lobby with vertical wood panelling and an orange, white and red wall sculpture.",
+  "negative": "text, letters, logos, watermark, cigarette, smoking, handheld shake, lens flare, teal and orange grade, plastic skin, extra fingers, distorted hands, cartoon, illustration",
+  "lenses": { "wide": "35mm", "medium": "50mm", "close": "85mm" },
+  "accent": "#9c1b1f",
+  "needs": ["image-generation", "image-to-video (start and end frame)", "talking-avatar (HeyGen or Hedra)"]
+}

@@ -1,0 +1,24 @@
+{
+  "slug": "freda",
+  "name": "Freda",
+  "token": "Freda, a poised woman in her early 40s with deep auburn to copper-red chin-to-shoulder-length curls with a side part, green-grey eyes, natural brows, soft matte skin with light freckles and a warm brick-red lip, wearing a burgundy wool-blend single-button blazer over a matching scoop-neck top, high-waist wide-leg burgundy trousers with a brown leather belt, black pointed pumps, a fine gold chain with small pearls, pearl stud earrings and a gold watch",
+  "mannequin_token": "a retro department-store mannequin with a glossy painted face, a red curled bob wig, painted red lips, a pearl necklace and a 1950s suit",
+  "refs": {
+    "master": "characters/freda/refs/freda-2027-turnaround.png",
+    "mannequin": [
+      "characters/freda/refs/mannequin-couch-burgundy.jpg",
+      "characters/freda/refs/mannequin-couch-hat.jpg",
+      "characters/freda/refs/mannequin-closeup.jpg",
+      "characters/freda/refs/mannequin-window-red-dress.jpg"
+    ],
+    "locked": [
+      "characters/freda/refs/locked/front-closeup.png",
+      "characters/freda/refs/locked/three-quarter.png",
+      "characters/freda/refs/locked/full-standing.png",
+      "characters/freda/refs/locked/seated-couch.png"
+    ]
+  },
+  "lock_prompt": "Studio portrait of an original woman in her early 40s, poised and confident with a hint of a knowing smile, deep auburn to copper-red chin-to-shoulder-length soft curls with a side part, green-grey eyes, natural brows, soft matte skin with light freckles, warm brick-red lip, pearl stud earrings and a fine gold chain with small pearls, burgundy blazer. Match the hair, wardrobe and jewellery of the attached turnaround sheet. Natural skin texture, 85mm, warm 3200K key light from camera-left, warm rim light on the hair, plain warm grey background.",
+  "voice": "Her own ElevenLabs Voice Design voice: woman in her 40s, warm alto, mid-Atlantic polish, unhurried. Not the Justin Case narrator voice.",
+  "never": ["cigarette", "smoking", "cigarette holder", "resemblance to a real person"]
+}
