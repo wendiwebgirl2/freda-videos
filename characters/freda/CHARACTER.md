@@ -12,7 +12,7 @@ Master reference: `refs/freda-2027-turnaround.png` (front, side, back). Mannequi
 | --- | --- | --- |
 | Age and presence | Early 40s, poised, confident, a hint of a knowing smile | The calm, unbothered stare |
 | Face | Oval face, high cheekbones, green-grey eyes, natural brows, light freckles allowed | Blue-grey eyes and arched brows as the starting point |
-| Hair | Deep auburn to copper red, chin-to-shoulder length, soft volume curls, side part | The red curled bob: her signature |
+| Hair | Deep auburn to copper red, chin-to-shoulder length, full voluminous curls with a side part | The red curled bob: her signature |
 | Makeup | Soft matte skin, defined lashes, warm brick-red lip | The red lip, matched to brick red `#9c1b1f` |
 | Wardrobe | Burgundy wool-blend suit: single-button blazer, matching scoop-neck top, high-waist wide-leg trousers, brown leather belt, black pointed pumps | The 1950s suiting silhouette, modernised |
 | Jewellery | Fine gold chain with small pearls, pearl stud earrings, gold watch, thin gold bracelet | Pearls, always |
