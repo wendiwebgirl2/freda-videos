@@ -34,7 +34,7 @@ for image and video generators (start/end-frame image-to-video, plus HeyGen or H
 
 | Film | Status |
 | --- | --- |
-| `films/freda-debut/` | The mannequin-to-woman transformation and cue:cast introduction. Prompts ready; face locked (front close-up), matching set next |
+| `films/freda-debut/` | The mannequin-to-woman transformation and cue:cast introduction. Prompts ready; all reference frames locked (close-up, three-quarter, full-standing, seated, mannequin) |
 
 ## Rules that apply to every film
 
